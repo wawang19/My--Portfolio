@@ -539,3 +539,21 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 }
 .btn-cv svg { width: 18px; height: 18px; }
 .btn-cv:hover { background: var(--accent); color: var(--on-accent); transform: translateY(-2px); box-shadow: 0 10px 30px var(--glow); }
+
+/* ----- About icons ----- */
+.about-icon { color: var(--accent-soft); transition: background 0.25s, border-color 0.25s, color 0.25s; }
+.about-icon svg { width: 22px; height: 22px; }
+.about-item:hover .about-icon { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+/* ----- Logos and icons ----- */
+.tech-icon img { width: 26px; height: 26px; object-fit: contain; }
+/* Keep brand logos readable on hover (no solid teal fill behind them) */
+.tech-card:hover .tech-icon {
+  background: color-mix(in srgb, var(--accent) 14%, var(--bg-alt));
+  border-color: var(--accent);
+}
+
+.sk-icon, .about-icon { color: var(--accent-soft); transition: background 0.25s, border-color 0.25s, color 0.25s; }
+.sk-icon svg, .about-icon svg { width: 22px; height: 22px; }
+.about-item:hover .about-icon { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.skill-card:hover .sk-icon { color: var(--on-accent); }
