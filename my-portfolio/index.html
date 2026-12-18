@@ -12,7 +12,13 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
+  <!-- ===== Animated background ===== -->
+  <div class="bg-fx" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="grid"></span>
+  </div>
   <!-- ===================== NAVBAR ===================== -->
   <header class="navbar">
     <div class="container nav-inner">
@@ -29,6 +35,7 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
@@ -311,11 +318,111 @@
       </div>
     </section>
 
+            <!-- ===================== CERTIFICATES ===================== -->
+    <section id="certificates" class="section alt">
+      <div class="container">
+        <p class="eyebrow">&gt; certificates</p>
+        <h2>My <span class="accent">Certificates</span></h2>
+        <p class="section-sub">Courses, trainings and achievements I've completed.</p>
+
+        <div class="cert-grid">
+
+          <!-- ============ CERTIFICATE 1 ============ -->
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <!-- TODO: add the picture at images/certificates/cert1.jpg -->
+              <img src="images/certificate/cert1.jpg" alt="Certificate 1" />
+            </div>
+            <div class="cert-body">
+              <div class="sk-head">
+                <span class="sk-label">Certificate // November 2026</span>
+                <div class="sk-num"><b>01</b></div>
+              </div>
+              <h3>Operations Center (SOC), Network Monitoring and Incident Response</h3>
+              <p class="cert-desc">Participated in a webinar about Security Operations Centers (SOC), network monitoring, and incident response, gaining knowledge of cybersecurity monitoring and handling security incidents.</p>
+              <div class="sk-tags"><span>Ethel Programming Computer Programming Services</span></div>
+              <!-- ★ This opens the picture. Or paste an online credential link instead -->
+              <a class="cert-link" href="images/certificate/cert1.jpg" target="_blank" rel="noopener">View Certificate &#8599;</a>
+            </div>
+          </article>
+
+          <!-- ============ CERTIFICATE 2 ============ -->
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <img src="images/certificate/cert2.jpg" alt="Certificate 2" />
+            </div>
+            <div class="cert-body">
+              <div class="sk-head">
+                <span class="sk-label">Certificate // November 2026</span>
+                <div class="sk-num"><b>02</b></div>
+              </div>
+              <h3>Network Monitoring and Troubleshooting: Ensuring Reliable IT Operations</h3>
+              <p class="cert-desc">Participated in a webinar focused on network monitoring and troubleshooting, learning about identifying network issues and maintaining reliable IT operations.</p>
+              <div class="sk-tags"><span>Ethel Programming Computer Programming Services</span></div>
+              <a class="cert-link" href="images/certificate/cert2.jpg" target="_blank" rel="noopener">View Certificate &#8599;</a>
+            </div>
+          </article>
+
+          <!-- ============ CERTIFICATE 3 ============ -->
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <img src="images/certificate/cert3.jpg" alt="Certificate 3" />
+            </div>
+            <div class="cert-body">
+              <div class="sk-head">
+                <span class="sk-label">Certificate // September 2026</span>
+                <div class="sk-num"><b>03</b></div>
+              </div>
+              <h3>ESP8266: Power-Up – Turning Ideas Into Smart Projects</h3>
+              <p class="cert-desc">Participated in a webinar about ESP8266 and learned how to turn creative ideas into smart technology projects.</p>
+              <div class="sk-tags"><span>Ethel Programming Computer Programming Services</span></div>
+              <a class="cert-link" href="images/certificate/cert3.jpg" target="_blank" rel="noopener">View Certificate &#8599;</a>
+            </div>
+          </article>
+
+          <!-- ============ CERTIFICATE 4 ============ -->
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <img src="images/certificate/cert4.jpg" alt="Certificate 4" />
+            </div>
+            <div class="cert-body">
+              <div class="sk-head">
+                <span class="sk-label">Certificate // September 2026</span>
+                <div class="sk-num"><b>04</b></div>
+              </div>
+              <h3>UI and UX for Web Developers</h3>
+              <p class="cert-desc">Participated in a webinar about UI/UX principles and learned the basics of creating user-friendly and visually appealing websites.</p>
+              <div class="sk-tags"><span>Ethel Programming Computer Programming Services</span></div>
+              <a class="cert-link" href="images/certificate/cert4.jpg" target="_blank" rel="noopener">View Certificate &#8599;</a>
+            </div>
+          </article>
+
+          <!-- ============ CERTIFICATE 5 ============ -->
+          <article class="cert-card reveal">
+            <div class="cert-thumb">
+              <img src="images/certificate/cert5.jpg" alt="Certificate 5" />
+            </div>
+            <div class="cert-body">
+              <div class="sk-head">
+                <span class="sk-label">Certificate // September 2026</span>
+                <div class="sk-num"><b>05</b></div>
+              </div>
+              <h3>Code-Lab Hands-On Program: Lead, Build, Connect</h3>
+              <p class="cert-desc">SParticipated in a hands-on programming webinar focused on developing coding skills, building projects, and connecting through technology.</p>
+              <div class="sk-tags"><span>Ethel Programming Computer Programming Services</span></div>
+              <a class="cert-link" href="images/certificate/cert5.jpg" target="_blank" rel="noopener">View Certificate &#8599;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
        <!-- ===================== EDUCATION ===================== -->
-    <section id="education" class="section alt">
+    <section id="education" class="section">
       <div class="container">
 
-        <h2>My <span class="accent">Education</span></h2>
+        <h2><span class="accent">Education</span></h2>
 
         <div class="edu-list">
 
@@ -428,13 +535,16 @@
             </div>
 
             <p class="social-text">You can also find me on:</p>
-            <div class="social-row">
-              <a href="mailto:ellevera.oscarjay19@gmail.com" class="social-btn" aria-label="Email">
+                       <div class="social-row">
+              <!-- ★ EMAIL: replace youremail@gmail.com with your real address -->
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ellevera.oscarjay19@gmail.com&amp;su=Hello%20from%20your%20portfolio" target="_blank" rel="noopener" class="social-btn" aria-label="Email" title="Send me an email">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               </a>
+              <!-- ★ ADD YOUR LINKEDIN LINK -->
               <a href="https://www.linkedin.com/in/oscar-jay-ellevera-067158457/" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
               </a>
+              <!-- ★ ADD YOUR GITHUB LINK -->
               <a href="https://github.com/wawang19" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
               </a>
@@ -453,6 +563,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>

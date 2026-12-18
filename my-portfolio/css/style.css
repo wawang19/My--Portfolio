@@ -575,3 +575,97 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .form-status.success { color: var(--accent-soft); }
 .form-status.error { color: #ff6b6b; }
 .msg-form .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ----- Animated background: drifting glows + fading grid ----- */
+.bg-fx { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+
+.bg-fx .blob { position: absolute; border-radius: 50%; filter: blur(95px); will-change: transform; }
+.bg-fx .b1 { width: 520px; height: 520px; top: -140px; left: -140px; background: var(--accent); opacity: 0.38; animation: drift1 24s ease-in-out infinite alternate; }
+.bg-fx .b2 { width: 480px; height: 480px; top: 30%; right: -160px; background: #0e7490; opacity: 0.4; animation: drift2 28s ease-in-out infinite alternate; }
+.bg-fx .b3 { width: 420px; height: 420px; bottom: -170px; left: 35%; background: #ffb020; opacity: 0.12; animation: drift3 32s ease-in-out infinite alternate; }
+
+.bg-fx .grid {
+  position: absolute; inset: 0; opacity: 0.55;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 35%, #000 15%, transparent 72%);
+  mask-image: radial-gradient(ellipse at 50% 35%, #000 15%, transparent 72%);
+}
+
+@keyframes drift1 { to { transform: translate(18vw, 24vh) scale(1.15); } }
+@keyframes drift2 { to { transform: translate(-22vw, -16vh) scale(0.9); } }
+@keyframes drift3 { to { transform: translate(-16vw, -22vh) scale(1.2); } }
+
+/* Let the background show through the sections */
+.hero { background: none; }
+.section.alt { background: color-mix(in srgb, var(--bg-alt) 55%, transparent); }
+
+/* Softer glows in light mode */
+:root[data-theme="light"] .bg-fx .blob { opacity: 0.22; }
+:root[data-theme="light"] .bg-fx .b3 { opacity: 0.1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-fx .blob { animation: none; }
+}
+
+/* ----- Certificates: same look and size as the skill cards ----- */
+.cert-card { border-radius: 6px; }
+.cert-thumb { aspect-ratio: 16 / 9; }
+.cert-body { padding: 24px; }
+.cert-body .sk-head { margin-bottom: 4px; }
+.cert-body h3 { font-size: 1.35rem; text-transform: uppercase; letter-spacing: -0.01em; margin: 6px 0 12px; }
+.cert-body .cert-desc { margin: 0 0 20px; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
+.cert-body .sk-tags { margin-bottom: 4px; }
+
+/* ===== Certificates (complete block) ===== */
+.cert-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 36px; }
+
+.cert-card {
+  position: relative; overflow: hidden; display: flex; flex-direction: column;
+  flex: 0 1 calc((100% - 48px) / 3); max-width: calc((100% - 48px) / 3); min-width: 0;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--surface);
+  transition: opacity 0.7s ease, transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+.cert-card::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; z-index: 1;
+  background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.4s;
+}
+.cert-card:hover { border-color: var(--accent); box-shadow: 0 12px 30px var(--glow); transform: translateY(-4px); }
+.cert-card:hover::before { transform: scaleX(1); }
+.reveal.visible.cert-card:hover { transform: translateY(-4px); }
+
+.cert-thumb { aspect-ratio: 16 / 9; background: var(--bg-alt); border-bottom: 1px solid var(--border); overflow: hidden; }
+.cert-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform 0.5s; }
+.cert-card:hover .cert-thumb img { transform: scale(1.04); }
+
+.cert-body { display: flex; flex-direction: column; flex: 1; padding: 24px; }
+.cert-body .sk-head { margin-bottom: 4px; }
+.cert-body h3 { font-size: 1.35rem; text-transform: uppercase; letter-spacing: -0.01em; margin: 6px 0 12px; }
+.cert-body .cert-desc { margin: 0 0 20px; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
+.cert-body .sk-tags { margin-bottom: 4px; }
+.cert-link { margin-top: auto; padding-top: 16px; font-weight: 600; font-size: 0.88rem; color: var(--accent-soft); }
+.cert-link:hover { text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .cert-card { flex-basis: calc((100% - 24px) / 2); max-width: calc((100% - 24px) / 2); }
+}
+@media (max-width: 600px) {
+  .cert-card { flex-basis: 100%; max-width: 100%; }
+}
+
+/* ----- Certificates: straight "Issued by" line instead of a slanted label ----- */
+.cert-body .cert-desc { flex: 1 1 auto; }          /* pushes the issuer + link to the bottom so every card lines up */
+
+.cert-body .sk-tags { display: block; margin: 0 0 4px; }
+.cert-body .sk-tags::before {
+  content: "Issued by"; display: block; margin-bottom: 6px;
+  font-family: "JetBrains Mono", monospace; font-size: 0.68rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--muted);
+}
+.cert-body .sk-tags span {
+  display: block; transform: none; border: 0; border-left: 2px solid var(--accent); background: none;
+  padding: 0 0 0 12px; font-family: "Inter", system-ui, sans-serif; font-size: 0.9rem; font-weight: 500;
+  letter-spacing: 0; text-transform: none; line-height: 1.5; color: var(--text);
+}
