@@ -402,11 +402,14 @@
               Create a free form at https://formspree.io, then paste your form URL into action="" below.
               Messages will be sent to your email.
             -->
-            <form class="msg-form" action="" method="POST">
+                        <form class="msg-form" id="contact-form" action="https://formspree.io/f/xrpkaqvj" method="POST">
               <label>Name<input type="text" name="name" placeholder="Your Name" required /></label>
               <label>Email<input type="email" name="email" placeholder="your.email@example.com" required /></label>
               <label>Message<textarea name="message" rows="5" placeholder="Your message..." required></textarea></label>
+              <!-- hidden spam trap: leave this as it is -->
+              <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
               <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-status" id="form-status" role="status"></p>
             </form>
           </div>
 

@@ -73,3 +73,50 @@ document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el))
 
 // ===================== FOOTER YEAR =====================
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// ===================== CONTACT FORM =====================
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = contactForm.querySelector("button[type='submit']");
+    const action = contactForm.getAttribute("action");
+
+    if (!action || action.includes("PASTE-YOUR")) {
+      formStatus.textContent = "The form isn't connected yet. Add your Formspree link in index.html.";
+      formStatus.className = "form-status error";
+      return;
+    }
+
+    const originalText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = "Sending...";
+    formStatus.textContent = "";
+    formStatus.className = "form-status";
+
+    try {
+      const response = await fetch(action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: { Accept: "application/json" },
+      });
+
+      if (response.ok) {
+        contactForm.reset();
+        formStatus.textContent = "Thank you! Your message has been sent.";
+        formStatus.className = "form-status success";
+      } else {
+        formStatus.textContent = "Something went wrong. Please try again.";
+        formStatus.className = "form-status error";
+      }
+    } catch (err) {
+      formStatus.textContent = "Network error. Please check your connection and try again.";
+      formStatus.className = "form-status error";
+    }
+
+    btn.disabled = false;
+    btn.textContent = originalText;
+  });
+}
