@@ -1,6 +1,4 @@
-/* =========================================================
-   THEME COLORS: change these to restyle the whole site
-   ========================================================= */
+
 :root {
   --bg: #060d14;
   --bg-alt: #0a1621;
@@ -107,7 +105,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 1.2rem;
 }
 
-/* ===================== HERO (photo on the LEFT) ===================== */
+
 .hero {
   min-height: 100vh; display: flex; align-items: center; padding: 120px 0 70px;
   background:
@@ -221,7 +219,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .chips.small { margin-top: 14px; }
 .chips.small span { padding: 4px 12px; font-size: 0.75rem; }
 
-/* ----- Projects: first one big, other two side by side ----- */
+
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
 .project { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 .project-grid .project:first-child { grid-column: 1 / -1; }
@@ -233,7 +231,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .project .links { display: flex; gap: 18px; margin-block: 18px 24px; font-size: 0.88rem; font-weight: 600; color: var(--accent-soft); }
 .project .links a:hover { text-decoration: underline; }
 
-/* ----- Education: 3 cards in a row ----- */
+
 .timeline { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .t-item {
   padding: 26px; border-radius: var(--radius); border: 1px solid var(--border);
@@ -243,7 +241,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .t-item h3 { margin-top: 8px; }
 .t-item p { color: var(--muted); font-size: 0.95rem; }
 
-/* ----- Contact: form on the LEFT, links on the right ----- */
+
 .contact-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; }
 .contact-form { order: -1; display: grid; gap: 16px; }
 .contact-list { display: grid; gap: 14px; align-content: start; }
@@ -324,7 +322,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .tech-bar i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--accent); transition: width 1.2s ease 0.2s; }
 .tech-card.visible .tech-bar i { width: calc(var(--n) * 1%); }
 
-/* Fix: lets cards lift on hover after the scroll animation finishes */
+
 .reveal.visible.skill-card:hover,
 .reveal.visible.card:hover { transform: translateY(-4px); }
 
@@ -378,7 +376,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   .edu-meta { width: 100%; margin-left: 68px; }
 } 
 
-/* ----- Projects: 2 equal cards ----- */
+
 .project-grid .project:first-child { grid-column: auto; }
 .project-grid .project:first-child .thumb { aspect-ratio: 16 / 10; }
 .project .links { margin-top: auto; padding-top: 18px; }
@@ -426,7 +424,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
     border-radius: 50px;
 }
 
-/* ----- About: big text card + stacked info cards ----- */
+
 .about-layout { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; margin-top: 36px; align-items: stretch; }
 
 .about-main {
@@ -457,7 +455,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   .about-layout { grid-template-columns: 1fr; }
 }
 
-/* ----- Tech cards: percent on the line + same hover as the skill cards ----- */
+
 .tech-card { position: relative; overflow: hidden; border-radius: 6px; }
 .tech-card::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
@@ -470,7 +468,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 
 .tech-top { margin-bottom: 20px; }
 
-/* percent is now plain text on the meter line, not a pill */
+
 .tech-pct {
   counter-reset: pct var(--n);
   padding: 0; border: 0; border-radius: 0; background: none;
@@ -483,7 +481,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   border-radius: 50%; background: var(--accent-soft); box-shadow: 0 0 10px var(--accent);
 }
 
-/* ----- UI/UX, Web Dev, Networking: 3 equal cards in one row ----- */
+
 .skills-grid { grid-template-columns: repeat(3, 1fr); }
 .skill-card:last-of-type:nth-of-type(odd) { grid-column: auto; }
 .skill-card { padding: 24px; }
@@ -531,7 +529,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   .contact-wrap { grid-template-columns: 1fr; }
 }
 
-/* ----- Download CV button ----- */
+
 .btn-cv {
   border-color: var(--accent); color: var(--accent-soft);
   background: color-mix(in srgb, var(--accent) 10%, transparent);
@@ -558,7 +556,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .about-item:hover .about-icon { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .skill-card:hover .sk-icon { color: var(--on-accent); }
 
-/* ----- Footer: dark panel with rounded top ----- */
+
 .footer {
   margin-top: 40px; padding: 44px 0 40px; text-align: center;
   background: #0b1a1f; color: #eaf4f4;
@@ -598,7 +596,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 @keyframes drift2 { to { transform: translate(-22vw, -16vh) scale(0.9); } }
 @keyframes drift3 { to { transform: translate(-16vw, -22vh) scale(1.2); } }
 
-/* Let the background show through the sections */
+
 .hero { background: none; }
 .section.alt { background: color-mix(in srgb, var(--bg-alt) 55%, transparent); }
 
@@ -610,7 +608,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   .bg-fx .blob { animation: none; }
 }
 
-/* ----- Certificates: same look and size as the skill cards ----- */
+
 .cert-card { border-radius: 6px; }
 .cert-thumb { aspect-ratio: 16 / 9; }
 .cert-body { padding: 24px; }
@@ -619,7 +617,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .cert-body .cert-desc { margin: 0 0 20px; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
 .cert-body .sk-tags { margin-bottom: 4px; }
 
-/* ===== Certificates (complete block) ===== */
+
 .cert-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 36px; }
 
 .cert-card {
@@ -655,9 +653,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
   .cert-card { flex-basis: 100%; max-width: 100%; }
 }
 
-/* ----- Certificates: straight "Issued by" line instead of a slanted label ----- */
-.cert-body .cert-desc { flex: 1 1 auto; }          /* pushes the issuer + link to the bottom so every card lines up */
-
+.cert-body .cert-desc { flex: 1 1 auto; }          
 .cert-body .sk-tags { display: block; margin: 0 0 4px; }
 .cert-body .sk-tags::before {
   content: "Issued by"; display: block; margin-bottom: 6px;
