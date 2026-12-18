@@ -557,3 +557,14 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .sk-icon svg, .about-icon svg { width: 22px; height: 22px; }
 .about-item:hover .about-icon { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .skill-card:hover .sk-icon { color: var(--on-accent); }
+
+/* ----- Footer: dark panel with rounded top ----- */
+.footer {
+  margin-top: 40px; padding: 44px 0 40px; text-align: center;
+  background: #0b1a1f; color: #eaf4f4;
+  border-radius: 24px 24px 0 0; border-top: 1px solid rgba(0, 194, 168, 0.35);
+}
+.footer-copy { font-weight: 700; font-size: 1rem; margin-bottom: 18px; }
+.footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 30px; }
+.footer-nav a { color: #8fa5ad; font-size: 0.92rem; transition: color 0.2s; }
+.footer-nav a:hover { color: #5eead4; }
