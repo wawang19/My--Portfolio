@@ -370,42 +370,58 @@
     <!-- ===================== CONTACT ===================== -->
     <section id="contact" class="section">
       <div class="container">
-        <p class="eyebrow">&gt; contact</p>
+       
         <h2>Get in <span class="accent">Touch</span></h2>
-        <p class="section-sub">Have a question or want to work together? Send me a message.</p>
 
-        <div class="contact-grid">
-          <div class="contact-list reveal">
-            <!-- ★ ADD YOUR EMAIL: replace the text after mailto: -->
-            <a class="card contact-item" href="mailto:">
-              <strong>Email</strong><span>your-email@example.com</span>
-            </a>
-            <!-- ★ ADD YOUR GITHUB LINK -->
-            <a class="card contact-item" href="#" target="_blank" rel="noopener">
-              <strong>GitHub</strong><span>github.com/your-username</span>
-            </a>
-            <!-- ★ ADD YOUR LINKEDIN LINK -->
-            <a class="card contact-item" href="#" target="_blank" rel="noopener">
-              <strong>LinkedIn</strong><span>linkedin.com/in/your-name</span>
-            </a>
-            <!-- ★ ADD YOUR FACEBOOK LINK (optional) -->
-            <a class="card contact-item" href="#" target="_blank" rel="noopener">
-              <strong>Facebook</strong><span>facebook.com/your-name</span>
-            </a>
+        <div class="contact-wrap">
+
+          <!-- Left: message form -->
+          <div class="contact-card reveal">
+            <p class="contact-intro">Have a question or want to work together? Send me a message.</p>
+
+            <!--
+              ★ CONTACT FORM
+              Create a free form at https://formspree.io, then paste your form URL into action="" below.
+              Messages will be sent to your email.
+            -->
+            <form class="msg-form" action="" method="POST">
+              <label>Name<input type="text" name="name" placeholder="Your Name" required /></label>
+              <label>Email<input type="email" name="email" placeholder="your.email@example.com" required /></label>
+              <label>Message<textarea name="message" rows="5" placeholder="Your message..." required></textarea></label>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
           </div>
 
-          <!--
-            ★ CONTACT FORM
-            Easiest option: create a free form at https://formspree.io,
-            then paste your form URL into the action="" below.
-          -->
-          <form class="card contact-form reveal" action="" method="POST">
-            <label>Name<input type="text" name="name" required /></label>
-            <label>Email<input type="email" name="email" required /></label>
-            <label>Message<textarea name="message" rows="5" required></textarea></label>
-            <button type="submit" class="btn btn-primary">Send Message</button>
-          </form>
-        </div>
+          <!-- Right: map + social icons -->
+          <div class="contact-card reveal">
+            <h3 class="find-me">Find Me Here</h3>
+
+            <div class="map-box">
+              <!-- ★ GOOGLE MAP: paste your embed link inside src="" (see the steps below) -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d539.3019226350342!2d124.81310024706171!3d8.419935929989363!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sph!4v1797573928346!5m2!1sen!2sph"
+                title="My location on Google Maps"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+            </div>
+
+            <p class="social-text">You can also find me on:</p>
+            <div class="social-row">
+              <!-- ★ ADD YOUR EMAIL: put your address after mailto: -->
+              <a href="mailto:ellevera.oscarjay19@gmail.com" class="social-btn" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </a>
+              <!-- ★ ADD YOUR LINKEDIN LINK -->
+              <a href="https://www.linkedin.com/in/oscar-jay-ellevera-067158457/" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <!-- ★ ADD YOUR GITHUB LINK -->
+              <a href="#" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
       </div>
     </section>
 
@@ -413,7 +429,7 @@
 
   <footer class="footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> Joshua B. Eviota. All rights reserved.</p>
+      <p>&copy; <span id="year"></span> Oscar Jay S. Ellevera. All rights reserved.</p>
     </div>
   </footer>
 
