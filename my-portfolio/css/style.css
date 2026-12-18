@@ -456,3 +456,40 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 @media (max-width: 960px) {
   .about-layout { grid-template-columns: 1fr; }
 }
+
+/* ----- Tech cards: percent on the line + same hover as the skill cards ----- */
+.tech-card { position: relative; overflow: hidden; border-radius: 6px; }
+.tech-card::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+  background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.4s;
+}
+.tech-card:hover::before { transform: scaleX(1); }
+
+.tech-icon { transition: background 0.25s, border-color 0.25s, color 0.25s; }
+.tech-card:hover .tech-icon { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+.tech-top { margin-bottom: 20px; }
+
+/* percent is now plain text on the meter line, not a pill */
+.tech-pct {
+  counter-reset: pct var(--n);
+  padding: 0; border: 0; border-radius: 0; background: none;
+  font-size: inherit; font-weight: 700; color: var(--text);
+}
+
+.tech-bar i { position: relative; }
+.tech-bar i::after {
+  content: ""; position: absolute; right: -2px; top: -2.5px; width: 11px; height: 11px;
+  border-radius: 50%; background: var(--accent-soft); box-shadow: 0 0 10px var(--accent);
+}
+
+/* ----- UI/UX, Web Dev, Networking: 3 equal cards in one row ----- */
+.skills-grid { grid-template-columns: repeat(3, 1fr); }
+.skill-card:last-of-type:nth-of-type(odd) { grid-column: auto; }
+.skill-card { padding: 24px; }
+.skill-card h3 { font-size: 1.35rem; }
+.sk-head { gap: 12px; }
+
+@media (max-width: 900px) {
+  .skills-grid { grid-template-columns: 1fr; }
+}
