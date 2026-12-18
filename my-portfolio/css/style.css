@@ -530,3 +530,12 @@ h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 @media (max-width: 900px) {
   .contact-wrap { grid-template-columns: 1fr; }
 }
+
+/* ----- Download CV button ----- */
+.btn-cv {
+  border-color: var(--accent); color: var(--accent-soft);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  transition: background 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.btn-cv svg { width: 18px; height: 18px; }
+.btn-cv:hover { background: var(--accent); color: var(--on-accent); transform: translateY(-2px); box-shadow: 0 10px 30px var(--glow); }
